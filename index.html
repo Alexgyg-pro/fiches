@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de Fiches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Gestionnaire de <span>Fiches</span></h1>
+    <div class="header-actions">
+        <label for="importFile" class="btn btn-outline" style="cursor:pointer;">⬆ Importer JSON</label>
+        <input type="file" id="importFile" accept=".json" style="display:none;" onchange="importJSON(this)">
+        <button class="btn btn-outline" onclick="exportJSON()">⬇ Exporter JSON</button>
+    </div>
+</header>
+
+<div class="grand-tabs" id="grandTabs"></div>
+
+<div class="main" id="mainContent"></div>
+
+<div id="modalOverlay" class="modal-overlay hidden" onclick="handleOverlayClick(event)">
+    <div class="modal" id="modalContent"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
